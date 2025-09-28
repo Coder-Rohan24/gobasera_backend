@@ -1,0 +1,40 @@
+[
+  {
+    "id": "f79f4232-3481-445a-9b1f-e4dbef8983d7",
+    "title": "Anirban ",
+    "description": "fewf",
+    "status": "closed",
+    "createdAt": "2025-09-28T15:53:37.394Z",
+    "closedAt": "2025-09-28T15:53:54.853Z",
+    "comments": [],
+    "like": 0,
+    "dislike": 0
+  },
+  {
+    "id": "1",
+    "title": "Welcome to GoBasera",
+    "description": "This is the first announcement.",
+    "status": "closed",
+    "createdAt": "2025-09-25T10:00:00.000Z",
+    "closedAt": "2025-09-28T15:53:53.245Z",
+    "comments": [
+      "Excited to be here!"
+    ],
+    "like": 2,
+    "dislike": 0
+  },
+  {
+    "id": "2",
+    "title": "System Maintenance",
+    "description": "Planned downtime at midnight.",
+    "status": "closed",
+    "createdAt": "2025-09-26T12:30:00.000Z",
+    "closedAt": "2025-09-27T08:00:00.000Z",
+    "comments": [
+      "Noted",
+      "Thanks for heads up"
+    ],
+    "like": 5,
+    "dislike": 1
+  }
+]
