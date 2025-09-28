@@ -8,7 +8,7 @@ const app = express();
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    (globalThis.process?.env?.FRONTEND_ORIGIN) || '*'
+    'https://gobasera-sigma.vercel.app'
   ]
 }));
 app.use(express.json());
